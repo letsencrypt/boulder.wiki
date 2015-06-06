@@ -7,6 +7,7 @@ This document will grow to include details useful for those wishing to run a CA 
 1. Distributed Validation Authorities
 1. Database Permissions
 1. OCSP
+1. Audit Logging
 
 ### Security Contexts
 Spread the different Boulder components into appropriate security contexts, and apply restrictive firewall rules.
@@ -24,3 +25,8 @@ Each Boulder process requiring DB access should do so with its' own DB account i
 
 ## OCSP
 Run the OCSP Updater tool regularly, and from an appropriate security context.
+
+## Audit Logging
+All log messages defined by the Baseline Requirements as auditable events, as well as others defined by the Boulder team, are marked with the string `[AUDIT]` at the beginning of their message payload. These messages should be specially filtered and retained per your audit requirements.
+
+**NOTE:** There is an outstanding issue with reliable logging from Boulder directly, Issue #298. Implementing parties should log using UNIX sockets to a standard logging daemon on the host system (syslog-ng, rsyslog, etc), and configure that to transmit the logs over TCP if they need to go off-box.

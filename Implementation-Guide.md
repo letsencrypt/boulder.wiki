@@ -13,7 +13,13 @@ This document will grow to include details useful for those wishing to run a CA 
 Spread the different Boulder components into appropriate security contexts, and apply restrictive firewall rules.
 
 ### Inter-Process Communication
-Use AMQPS (AMQP over TLS) for all internal communication. Each Boulder instance should have only its' own AMQP account information, and each account should be restricted to writing to only the necessary topics.
+#### Transport Security
+Use AMQPS (AMQP over TLS) with client-certificates for all internal communication. In Boulder, configure this with the "amqp->tls" configuration section.
+
+#### Per-Client Permissions
+Each Boulder instance should have only its' own AMQP account information, and each account should be restricted to writing to only the necessary topics.
+A sample configuration and configuration tool reside at {{TBD}}.
+
 
 ### Distributed Validation Authorities
 The VA is designed to be run in multiple locations, to test multiple paths to validate domains. 

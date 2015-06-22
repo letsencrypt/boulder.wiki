@@ -1,4 +1,4 @@
-This document will grow to include details useful for those wishing to run a CA with Boulder.
+This document will grow to include details useful for those wishing to operate a CA using Boulder.
 # THIS DOCUMENT IS A DRAFT
 
 ## Outline

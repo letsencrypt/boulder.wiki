@@ -8,6 +8,7 @@ This page contains requirements and guidelines for boulder contributions.
 * Boulder must implement the ACME specification as currently defined by [acme-spec](https://github.com/letsencrypt/acme-spec) master. If a spec change is required for boulder functionality, a patch to the spec must be submitted _and merged_ before boulder can implement.
 
 # Review Requirements
+* All boulder patches require approval from two reviewers. This does not apply to patches that contain only new tests, or improvements to existing tests.
 * Review changes to or addition of tests just as rigorously as you review code changes. Consider: Do tests actually test what they mean to test? Is this the best way to test the functionality in question?
 
 # Patch Guidelines

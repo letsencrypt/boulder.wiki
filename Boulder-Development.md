@@ -11,7 +11,7 @@ This page contains requirements and guidelines for boulder contributions.
 * Review changes to or addition of tests just as rigorously as you review code changes. Consider: Do tests actually test what they mean to test? Is this the best way to test the functionality in question?
 
 # Patch Guidelines
-* Please include helpful comments. Most code should be written clearly enough that it doesn't require comments, but where this is not possible please clarify with comments.
+* Please include helpful comments. No need to gratuitously comment clear code, but make sure it's clear why things are being done.
 * Include information in your pull request about what you're trying to accomplish with your patch.
 
 # Review Guidelines

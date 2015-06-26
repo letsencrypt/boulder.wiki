@@ -9,7 +9,7 @@ This page contains requirements and guidelines for boulder contributions.
 
 # Review Requirements
 * All boulder patches require approval from two reviewers. This does not apply to patches that contain only new tests, or improvements to existing tests.
-* Review changes to or addition of tests just as rigorously as you review code changes. Consider: Do tests actually test what they mean to test? Is this the best way to test the functionality in question?
+* Review changes to or addition of tests just as rigorously as you review code changes. Consider: Do tests actually test what they mean to test? Is this the best way to test the functionality in question? Do the tests cover all the functionality in the patch, including error cases?
 
 # Patch Guidelines
 * Please include helpful comments. No need to gratuitously comment clear code, but make sure it's clear why things are being done.

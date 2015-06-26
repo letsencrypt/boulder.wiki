@@ -14,6 +14,11 @@ This page contains requirements and guidelines for boulder contributions.
 # Patch Guidelines
 * Please include helpful comments. No need to gratuitously comment clear code, but make sure it's clear why things are being done.
 * Include information in your pull request about what you're trying to accomplish with your patch.
+* Do not include `XXX`s or naked `TODO`s. Use the formats:
+```
+// TODO(<email-address>): Hoverboard + Time-machine unsupported until upstream patch.
+// TODO(Issue #<num>): Pending hoverboard/time-machine interface.
+```
 
 # Review Guidelines
 

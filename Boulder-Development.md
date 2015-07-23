@@ -9,6 +9,9 @@ This page contains requirements and guidelines for boulder contributions.
 
 # Review Requirements
 * All boulder patches require approval from two reviewers. This does not apply to patches that contain only new tests, or improvements to existing tests.
+* New commits pushed to a branch invalidate previous reviews. In other words, two reviewers must give positive reviews of a branch after its most recent pushed commit.
+* You cannot review your own code.
+* If a branch contains commits from multiple authors, it needs two reviewers who are not authors of commits on that branch.
 * Review changes to or addition of tests just as rigorously as you review code changes. Consider: Do tests actually test what they mean to test? Is this the best way to test the functionality in question? Do the tests cover all the functionality in the patch, including error cases?
 
 # Patch Guidelines

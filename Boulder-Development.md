@@ -6,6 +6,7 @@ This page contains requirements and guidelines for boulder contributions.
 * We are currently accepting patches only for issues with Deployment or General Availability milestones. This does not apply to patches that contain only new tests, or improvements to existing tests, or documentation.
 * All new functionality must be accompanied by tests.
 * Boulder must implement the ACME specification as currently defined by [acme-spec](https://github.com/letsencrypt/acme-spec) master. If a spec change is required for boulder functionality, a patch to the spec must be submitted _and merged_ before boulder can implement.
+* All patches must meet the deployability requirements listed below.
 
 # Review Requirements
 * All boulder patches require approval from two reviewers. This does not apply to patches that contain only new tests, or improvements to existing tests.
@@ -24,5 +25,18 @@ This page contains requirements and guidelines for boulder contributions.
 // TODO(Issue #<num>): Pending hoverboard/time-machine interface.
 ```
 
-# Review Guidelines
+# Deployability
 
+We want to ensure that a new Boulder revision can be deployed to the currently running Boulder production instance without requiring config changes first. We also want to ensure that during a deploy, services can be restarted in any order. That means two things:
+
+## Good zero values for config fields
+
+Any newly added config field must have a usable [zero value](https://tour.golang.org/basics/12). That is to say, if a config field is absent, Boulder shouldn't crash or misbehave. If that config file names a file to be read, Boulder should be able to proceed without that file being read.
+
+Note that there are some config fields that we want to be a hard requirement. To handle such a field, first add it as optional, then file an issue to make it required after the next deploy is complete.
+
+In general, we would like our deploy process to be: deploy new code + old config; then immediately after deploy the same code + new config. This makes deploys cheaper so we can do them more often, and allows us to more readily separate deploy-triggered problems from config-triggered problems.
+
+## Flag-gated RPCs
+
+When you add a new RPC to a Boulder service (e.g. `SA.GetFoo()`), all components that call that RPC should wrap those calls in some flag. Generally this will be a boolean config field `UseFoo`. Since `UseFoo`'s zero value is false, a deploy with the existing config will not call `SA.GetFoo()`. Then, once the deploy is complete and we know that all SA instances support the `GetFoo()` RPC, we do a followup config deploy that sets `UseFoo()` to true.

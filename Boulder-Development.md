@@ -53,3 +53,11 @@ Note that this makes it possible to edit the local copy of our dependencies rath
 Instead, it's better to contribute a patch upstream, then pull down changes. For dependencies that we expect to update semi-regularly, we create a fork in the letsencrypt organization, and vendorize that fork. For such forked dependencies, make changes by submitting a pull request to the letsencrypt fork. Once the pull request is reviewed and merged, (a) submit the changes as an upstream pull request, and (b) run `godep` to update to the latest version in the main Boulder. There are two advantages to this approach:
   - If upstream is slow to merge for any reason, we don't have to wait.
   - When we make changes, our first review is from other Boulder contributors rather than upstream. That way we make sure code meets our needs first before asking someone else to spend time on it.
+
+# Merging
+
+Our GitHub settings require that a branch be up-to-date with master and have passing tests before it can merge. That means, if there are two pending pull requests, and you merge one, the other pull request is immediately out of date, and someone needs to hit the "Update branch" button, which merges in master and re-runs tests. In general, we don't bother to hit "Update branch" until the code is fully reviewed and ready to merge. This avoids excessive merge commits in the git log. It's the responsibility of the second reviewer to hit the "Update branch" button, wait for tests to pass, and hit "Merge" once that happens.
+
+However, when a branch has conflicts, it is the submitter's responsibility to manually merge and resolve those conflicts. The GitHub UI for a branch with conflicts looks very similar to the UI for a branch that is merely out of date with master, so check carefully. Both have a greyed out merge button.
+
+When we get pull requests from branches outside of the Boulder repository, e.g. from a contributor's own fork, the "Update branch" button is unavailable. In those cases, once review is complete, ask the contributor to merge latest master into their branch, and merge their branch once tests pass. Keep in mind that any other branches merged in the meantime will require the outside contributor to merge master once again, so you can speed things up by considering the order of merges.

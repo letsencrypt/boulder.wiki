@@ -54,6 +54,8 @@ Instead, it's better to contribute a patch upstream, then pull down changes. For
   - If upstream is slow to merge for any reason, we don't have to wait.
   - When we make changes, our first review is from other Boulder contributors rather than upstream. That way we make sure code meets our needs first before asking someone else to spend time on it.
 
+When vendorizing dependencies, it's important to make sure tests pass on the version you are vendorizing. Currently we enforce this by requiring that pull requests containing a dependency update include a comment indicating that you ran the tests and that they succeeded, preferably with the command line you run them with.
+
 # Merging
 
 Our GitHub settings require that a branch be up-to-date with master and have passing tests before it can merge. That means, if there are two pending pull requests, and you merge one, the other pull request is immediately out of date, and someone needs to hit the "Update branch" button, which merges in master and re-runs tests. In general, we don't bother to hit "Update branch" until the code is fully reviewed and ready to merge. This avoids excessive merge commits in the git log. It's the responsibility of the second reviewer to hit the "Update branch" button, wait for tests to pass, and hit "Merge" once that happens.

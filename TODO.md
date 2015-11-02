@@ -15,7 +15,6 @@ What we need to get done before GA.
 ## Compliance
 
 * Asynchronous cert issuance ([#435](https://github.com/letsencrypt/boulder/issues/435))
-* Enforce use of AMQPS ([#393](https://github.com/letsencrypt/boulder/issues/393)
 
 ## Features
 

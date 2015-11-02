@@ -27,6 +27,5 @@ What we need to get done before GA.
 
 ## Tooling
 
-* Choose SQL migration tool + add documentation ([#111](https://github.com/letsencrypt/boulder/issues/111))
 * Build a load testing tool ([#20](https://github.com/letsencrypt/boulder/issues/20))
 * Add documentation for policy blacklist exclusion process

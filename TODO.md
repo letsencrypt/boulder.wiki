@@ -10,7 +10,6 @@ What we need to get done before GA.
 * Limit number of contacts per reg ([#445](https://github.com/letsencrypt/boulder/issues/445))
 * Fix URL handling ([#437](https://github.com/letsencrypt/boulder/issues/437))
 * Don't return internal server error for anything the user causes ([#344](https://github.com/letsencrypt/boulder/issues/344))
-* OCSP-Update shouldn't update expired certificates ([#254](https://github.com/letsencrypt/boulder/issues/254))
 
 ## Compliance
 

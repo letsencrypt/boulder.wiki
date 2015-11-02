@@ -19,7 +19,6 @@ What we need to get done before GA.
 ## Features
 
 * Multi-VA..? ([#321](https://github.com/letsencrypt/boulder/issues/321))
-* Store IP addresses resolved during validation ([#440](https://github.com/letsencrypt/boulder/issues/440))
 * Add HMAC based registration recovery ([#433](https://github.com/letsencrypt/boulder/issues/433))
 * Add contact registration recovery ([#432](https://github.com/letsencrypt/boulder/issues/432))
 * VA should retry validation ([#269](https://github.com/letsencrypt/boulder/issues/269))

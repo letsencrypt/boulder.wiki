@@ -8,7 +8,6 @@ What we need to get done before GA.
 * Use TCP to send StatsD metrics ([#468](https://github.com/letsencrypt/boulder/issues/468))
 * Localized nonce state ([#463](https://github.com/letsencrypt/boulder/issues/463))
 * Fix URL handling ([#437](https://github.com/letsencrypt/boulder/issues/437))
-* Don't return internal server error for anything the user causes ([#344](https://github.com/letsencrypt/boulder/issues/344))
 
 ## Compliance
 

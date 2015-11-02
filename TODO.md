@@ -14,7 +14,6 @@ What we need to get done before GA.
 
 ## Compliance
 
-* Update challenges to match spec ([PR#497](https://github.com/letsencrypt/boulder/pull/497), [#434](https://github.com/letsencrypt/boulder/issues/434))
 * Allow HEAD for all resources ([#464](https://github.com/letsencrypt/boulder/issues/464))
 * Asynchronous cert issuance ([#435](https://github.com/letsencrypt/boulder/issues/435))
 * Enforce use of AMQPS ([#393](https://github.com/letsencrypt/boulder/issues/393)

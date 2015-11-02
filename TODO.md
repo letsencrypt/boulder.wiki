@@ -23,7 +23,6 @@ What we need to get done before GA.
 * Add verbose logging of request bodies ([#240](https://github.com/letsencrypt/boulder/issues/240))
 * Generate CRL ([#232](https://github.com/letsencrypt/boulder/issues/232), [cfssl#43](https://github.com/cloudflare/cfssl/issues/43))
 * Add debian weak key testing ([#157](https://github.com/letsencrypt/boulder/issues/157))
-* Handle SIGTERM gracefully for all services ([#77](https://github.com/letsencrypt/boulder/issues/77))
 * Add WFE rate limiting ([#70](https://github.com/letsencrypt/boulder/issues/70))
 
 ## Tooling

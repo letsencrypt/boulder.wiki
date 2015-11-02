@@ -5,7 +5,6 @@ What we need to get done before GA.
 ## Bugs
 
 * Fix logging of pointer adresses ([#492](https://github.com/letsencrypt/boulder/issues/492))
-* Fix CORS headers ([#469](https://github.com/letsencrypt/boulder/issues/469))
 * Use TCP to send StatsD metrics ([#468](https://github.com/letsencrypt/boulder/issues/468))
 * Localized nonce state ([#463](https://github.com/letsencrypt/boulder/issues/463))
 * Limit number of contacts per reg ([#445](https://github.com/letsencrypt/boulder/issues/445))

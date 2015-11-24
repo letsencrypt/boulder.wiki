@@ -9,7 +9,7 @@ Problems:
    packages, because the config embeds types which are part of the constructor
    signature for those objects.
 
-Long-term Plan:
+Long-term plan:
 
 Each main.go should define a config struct inside it. To reduce duplication,
 this config struct will embed or contain other config structs, like AMQPConfig and DBConfig

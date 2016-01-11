@@ -9,7 +9,7 @@ This page contains requirements and guidelines for boulder contributions.
 
 # Review Requirements
 * All boulder patches require approval from two reviewers. Exception: Patches that contain only changes to tests, documentation, and/or comments can be merged with approval from one reviewer.
-* Pull requests from current master into the 'staging' or 'release' branches can be merged with approval from one reviewer, including the submitter. This is because any code in master has already been through the normal code review process. Pull requests into 'staging' or 'release' that aren't directly from master require the normal code review process. 
+* Pull requests from current master into the 'staging' or 'release' branches can be merged without review. This is because any code in master has already been through the normal code review process. Pull requests into 'staging' or 'release' that aren't directly from master require the normal code review process. 
 * New commits pushed to a branch invalidate previous reviews. In other words, two reviewers must give positive reviews of a branch after its most recent pushed commit.
 * You cannot review your own code.
 * If a branch contains commits from multiple authors, it needs two reviewers who are not authors of commits on that branch.

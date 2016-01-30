@@ -18,7 +18,7 @@ client, has authentication support, provides ways to include metadata for a
 request like trace ids, is built on top of HTTP/2 (which is why the first
 attributes listed here were possible), includes a code generator so we can
 reduce the hefty copy-and-paste costs to making and changing RPCs, it's
-cross-language, and it's open source and supported by Google, a repubtable
+cross-language, and it's open source and supported by Google, a reputable
 engineering organization. And, since gRPC is on top of HTTP/2, we  could replace our current MySQL-over-VPN connections to the other data center (that are not multiplexed, secured only by the VPN, and with a protocol not designed for traveling over large latencies) by contacting the gRPC'ed SA in another datacenter instead of the MySQL database.
 
 There is one additional complication with moving to gRPC. One of the things our

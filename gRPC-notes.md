@@ -22,7 +22,7 @@ cross-language, and it's open source and supported by Google, a reputable
 engineering organization. And, since gRPC is on top of HTTP/2, we  could replace our current MySQL-over-VPN connections to the other data center (that are not multiplexed, secured only by the VPN, and with a protocol not designed for traveling over large latencies) by contacting the gRPC'ed SA in another datacenter instead of the MySQL database.
 
 There is one additional complication with moving to gRPC. One of the things our
-RabbitMQ RPC layer had was the lack of coordinating which server proces RPC
+RabbitMQ RPC layer had was the lack of coordinating which server process RPC
 messages would be handled by any given client request. The servers would all
 just pluck off the queue of incoming requests and respond to the correct
 randomly-generated client queue.

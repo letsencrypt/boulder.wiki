@@ -30,7 +30,7 @@ randomly-generated client queue.
 For gRPC, we're going to have to configure the clients so that they know which
 hosts to talk to.
 
-One implementation of this would be to add command line flags to each service for each set of hosts they need to talk to. For instance, the WFE would gain a `-ra_hosts` and `-sa_hosts` flags that would be comma separated IP addresses and ports (or hostnames and ports)  ship a config file mapping service names to IP addresses or host names (with ports) for the servers that can satisfy those services' requests. An alternative would be to ship a config file that works similarly.
+One implementation of this would be to add command line flags to each service for each set of hosts they need to talk to. For instance, the WFE would gain a `-ra_hosts` and `-sa_hosts` flags that would be comma separated IP addresses and ports (or hostnames and ports). An alternative would be to ship a config file mapping service names to IP addresses or host names (with ports) for the servers that can satisfy those services' requests.
 
 In the actual code, boulder would implement a
 [`Picker`](https://godoc.org/google.golang.org/grpc/#Picker) that would randomly

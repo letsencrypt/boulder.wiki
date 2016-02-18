@@ -1,9 +1,9 @@
-Internet PKI RFC: https://www.ietf.org/rfc/rfc5280.txt
-OCSP RFC: https://tools.ietf.org/html/rfc6960
-CAA RFC: https://tools.ietf.org/html/rfc6844
-CT RFC: https://tools.ietf.org/html/rfc6962
-JWS RFC: https://tools.ietf.org/html/rfc7515
-ACME specification draft: https://datatracker.ietf.org/doc/draft-ietf-acme-acme/
+* Internet PKI RFC: https://www.ietf.org/rfc/rfc5280.txt
+* OCSP RFC: https://tools.ietf.org/html/rfc6960
+* CAA RFC: https://tools.ietf.org/html/rfc6844
+* CT RFC: https://tools.ietf.org/html/rfc6962
+* JWS RFC: https://tools.ietf.org/html/rfc7515
+* ACME specification draft: https://datatracker.ietf.org/doc/draft-ietf-acme-acme/
 
 CA/B Forum Baseline Requirements: https://cabforum.org/wp-content/uploads/CA-Browser-Forum-BR-1.3.3.pdf
 

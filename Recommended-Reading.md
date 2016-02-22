@@ -9,4 +9,6 @@ CA/B Forum Baseline Requirements: https://cabforum.org/wp-content/uploads/CA-Bro
 
 Let's Encrypt CPS: https://letsencrypt.org/documents/ISRG-CPS-September-22-2015.pdf
 
-The Go Programming Language by Donovan and Kernighan (http://www.gopl.io/)
+The Go Programming Language by Donovan and Kernighan: http://www.gopl.io/
+
+A Layman's Guide to a Subset of ASN.1, BER, and DER: http://luca.ntop.org/Teaching/Appunti/asn1.html

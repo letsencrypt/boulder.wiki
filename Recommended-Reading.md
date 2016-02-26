@@ -1,5 +1,6 @@
 * Internet PKI RFC: https://www.ietf.org/rfc/rfc5280.txt
 * OCSP RFC: https://tools.ietf.org/html/rfc6960
+  * Lightweight OCSP profile RFC: https://tools.ietf.org/html/rfc5019
 * CAA RFC: https://tools.ietf.org/html/rfc6844
 * CT RFC: https://tools.ietf.org/html/rfc6962
 * JWS RFC: https://tools.ietf.org/html/rfc7515

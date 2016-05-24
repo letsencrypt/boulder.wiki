@@ -23,3 +23,11 @@ A Layman's Guide to a Subset of ASN.1, BER, and DER: http://luca.ntop.org/Teachi
 * Microsoft Windows: http://social.technet.microsoft.com/wiki/contents/articles/3281.aspx
 * Apple OS X: http://www.apple.com/certificateauthority/ca_program.html
 * Android: http://code.google.com/p/android/issues/entry
+
+## Mailing lists
+* IETF ACME: https://www.ietf.org/mail-archive/web/acme/current/maillist.html
+* cabfpub: https://cabforum.org/pipermail/public/
+* mozilla.dev.security: https://groups.google.com/forum/#!forum/mozilla.dev.security
+* mozilla.dev.security.policy: https://groups.google.com/forum/#!forum/mozilla.dev.security.policy
+* ct-policy: https://groups.google.com/a/chromium.org/forum/#!forum/ct-policy
+* IETF TRANS: https://www.ietf.org/mail-archive/web/trans/current/maillist.html

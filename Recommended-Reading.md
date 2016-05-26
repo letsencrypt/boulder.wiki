@@ -31,3 +31,4 @@ A Layman's Guide to a Subset of ASN.1, BER, and DER: http://luca.ntop.org/Teachi
 * mozilla.dev.security.policy: https://groups.google.com/forum/#!forum/mozilla.dev.security.policy
 * ct-policy: https://groups.google.com/a/chromium.org/forum/#!forum/ct-policy
 * IETF TRANS: https://www.ietf.org/mail-archive/web/trans/current/maillist.html
+* Bulletproof TLS Newsletter: https://www.feistyduck.com/bulletproof-tls-newsletter/

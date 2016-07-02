@@ -35,6 +35,7 @@ kind/security    # identifies an security issue/vulnerability in
 kind/tests       # identifies missing or flaky tests
 kind/docs        # identifies missing or incorrect documentation
 kind/question    # identifies design questions
+kind/update      # identifies/requires a dependency update
 ```
 
 `status/*` labels should be used to indicate the current status of a issue.

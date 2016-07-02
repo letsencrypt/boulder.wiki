@@ -25,6 +25,7 @@ layer/config  # affects the configuration layer
 ```
 kind/feature     # adds a completely new feature
 kind/enhancement # enhances a already existing working feature
+kind/cleanup     # simplifies a overly complex implementation
 kind/performance # affects the performance of a component
 kind/metrics     # affects the metrics of a component
 kind/migration   # requires a SQL migration

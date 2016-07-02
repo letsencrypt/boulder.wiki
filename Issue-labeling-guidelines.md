@@ -1,6 +1,6 @@
 A issue should have at least one of the following types of label and should try to use the minimal set that best describes the issue. In most cases an issue will need to have a `area/*`, `layer/*`, and `kind/*` label although a subset of these may best describe the issue.
 
-`area/*` labels should be used to indicate what sections of the boulder system are affected by a issue.
+`area/*` labels should be used to indicate what sections of the boulder system are affected by a issue. (color: #4B7C8C)
 
 ```
 area/wfe   # affects boulder-wfe
@@ -11,7 +11,7 @@ area/ca    # affects boulder-ca
 area/tools # affects various cmd/ tools
 ```
 
-`layer/*` labels should be used for issues which are about a specific internal boulder layer.
+`layer/*` labels should be used for issues which are about a specific internal boulder layer. (color: #A4CD6B)
 
 ```
 layer/api     # affects the external HTTP API layer
@@ -20,7 +20,7 @@ layer/storage # affects the storage layer
 layer/config  # affects the configuration layer
 ```
 
-`kind/*` labels should be used to indicate the type of a issue. different types are not mutually exclusive but a minimal set should be used (i.e. if multiple types are needed the issue can probably be split into multiple distinct issues).
+`kind/*` labels should be used to indicate the type of a issue. different types are not mutually exclusive but a minimal set should be used (i.e. if multiple types are needed the issue can probably be split into multiple distinct issues). (color: #7F5195)
 
 ```
 kind/feature     # adds a completely new feature
@@ -38,7 +38,7 @@ kind/question    # identifies design questions
 kind/update      # identifies/requires a dependency update
 ```
 
-`status/*` labels should be used to indicate the current status of a issue.
+`status/*` labels should be used to indicate the current status of a issue. (color: #E0B574)
 
 ```
 status/blocked/go   # blocked by a change in supported golang version

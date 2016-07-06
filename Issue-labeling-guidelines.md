@@ -9,6 +9,7 @@ area/sa    # affects boulder-sa
 area/va    # affects boulder-va
 area/ca    # affects boulder-ca
 area/tools # affects various cmd/ tools
+area/integration # affects integration testing
 ```
 
 `layer/*` labels should be used for issues which are about a specific internal boulder layer. (color: #A4CD6B)

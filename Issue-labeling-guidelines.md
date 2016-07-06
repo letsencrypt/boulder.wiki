@@ -3,12 +3,12 @@ A issue should have at least one of the following types of label and should try 
 `area/*` labels should be used to indicate what sections of the boulder system are affected by a issue. (color: #4B7C8C)
 
 ```
-area/wfe   # affects boulder-wfe
-area/ra    # affects boulder-ra
-area/sa    # affects boulder-sa
-area/va    # affects boulder-va
-area/ca    # affects boulder-ca
-area/tools # affects various cmd/ tools
+area/wfe         # affects boulder-wfe
+area/ra          # affects boulder-ra
+area/sa          # affects boulder-sa
+area/va          # affects boulder-va
+area/ca          # affects boulder-ca
+area/tools       # affects various cmd/ tools
 area/integration # affects integration testing
 ```
 

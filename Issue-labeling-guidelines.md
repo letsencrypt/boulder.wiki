@@ -9,6 +9,7 @@ area/sa          # affects boulder-sa
 area/va          # affects boulder-va
 area/ca          # affects boulder-ca
 area/tools       # affects various cmd/ tools
+area/libraries   # affects various local libraries
 area/integration # affects integration testing
 ```
 

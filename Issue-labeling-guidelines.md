@@ -25,19 +25,20 @@ layer/config  # affects the configuration layer
 `kind/*` labels should be used to indicate the type of a issue. different types are not mutually exclusive but a minimal set should be used (i.e. if multiple types are needed the issue can probably be split into multiple distinct issues). (color: #7F5195)
 
 ```
-kind/feature     # adds a completely new feature
-kind/enhancement # enhances a already existing working feature
-kind/cleanup     # simplifies a overly complex implementation
-kind/performance # affects the performance of a component
-kind/metrics     # affects the metrics of a component
-kind/migration   # requires a SQL migration
-kind/bug         # identifies an issue in existing code
-kind/security    # identifies an security issue/vulnerability in 
-                 # existing code
-kind/tests       # identifies missing or flaky tests
-kind/docs        # identifies missing or incorrect documentation
-kind/question    # identifies design questions
-kind/update      # identifies/requires a dependency update
+kind/feature         # adds a completely new feature
+kind/enhancement     # enhances a already existing working feature
+kind/cleanup         # simplifies a overly complex implementation
+kind/performance     # affects the performance of a component
+kind/metrics         # affects the metrics of a component
+kind/migration       # requires a SQL migration
+kind/bug             # identifies an issue in existing code
+kind/security        # identifies an security issue/vulnerability in 
+                     # existing code
+kind/tests           # identifies missing or flaky tests
+kind/docs            # identifies missing or incorrect documentation
+kind/question        # identifies design questions
+kind/update          # identifies/requires a dependency update
+kind/breaking-change # identifies an issue that causes a breaking change to the external API
 ```
 
 `status/*` labels should be used to indicate the current status of a issue. (color: #E0B574)

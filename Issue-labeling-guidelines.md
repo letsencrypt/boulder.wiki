@@ -39,6 +39,7 @@ kind/docs            # identifies missing or incorrect documentation
 kind/question        # identifies design questions
 kind/update          # identifies/requires a dependency update
 kind/breaking-change # identifies an issue that causes a breaking change to the external API
+kind/client          # identifies an issue with a ACME client, not with Boulder itself
 ```
 
 `status/*` labels should be used to indicate the current status of a issue. (color: #E0B574)

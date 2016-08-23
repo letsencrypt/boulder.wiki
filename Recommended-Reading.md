@@ -1,3 +1,5 @@
+## Standards documents
+
 * Internet PKI RFC: https://www.ietf.org/rfc/rfc5280.txt
 * OCSP RFC: https://tools.ietf.org/html/rfc6960
   * Lightweight OCSP profile RFC: https://tools.ietf.org/html/rfc5019
@@ -6,16 +8,11 @@
 * JWS RFC: https://tools.ietf.org/html/rfc7515
 * ACME specification draft: https://datatracker.ietf.org/doc/draft-ietf-acme-acme/
 
-CA/B Forum Baseline Requirements: https://cabforum.org/wp-content/uploads/CA-Browser-Forum-BR-1.3.3.pdf
+## Legal / Policy documents
 
-Let's Encrypt Policy and Legal Repository (CP, CPS, Subscriber Agreement, Privacy Policy): https://letsencrypt.org/repository/
-
-IdenTrust Policy documents (LE's CP/CPS have to be compatible with IdenTrust CP): https://secure.identrust.com/certificates/policy/ts/
-
-The Go Programming Language by Donovan and Kernighan: http://www.gopl.io/
-
-A Layman's Guide to a Subset of ASN.1, BER, and DER: http://luca.ntop.org/Teaching/Appunti/asn1.html
-
+* CA/B Forum Baseline Requirements: https://cabforum.org/wp-content/uploads/CA-Browser-Forum-BR-1.3.3.pdf
+* Let's Encrypt Policy and Legal Repository (CP, CPS, Subscriber Agreement, Privacy Policy): https://letsencrypt.org/repository/
+* IdenTrust Policy documents (LE's CP/CPS have to be compatible with IdenTrust CP): https://secure.identrust.com/certificates/policy/ts/
 
 ## Root programs
 * Chrome (not a root program, but has a policy): https://www.chromium.org/Home/chromium-security/root-ca-policy
@@ -32,3 +29,8 @@ A Layman's Guide to a Subset of ASN.1, BER, and DER: http://luca.ntop.org/Teachi
 * ct-policy: https://groups.google.com/a/chromium.org/forum/#!forum/ct-policy
 * IETF TRANS: https://www.ietf.org/mail-archive/web/trans/current/maillist.html
 * Bulletproof TLS Newsletter: https://www.feistyduck.com/bulletproof-tls-newsletter/
+
+## Misc
+
+* The Go Programming Language by Donovan and Kernighan: http://www.gopl.io/
+* A Layman's Guide to a Subset of ASN.1, BER, and DER: http://luca.ntop.org/Teaching/Appunti/asn1.html

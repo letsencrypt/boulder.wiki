@@ -1,3 +1,5 @@
+[Note: This transition has been achieved and we now use gRPC exclusively for our RPC. We're quite happy with it.]
+
 Our homegrown RPC has served us well but the amount of copy and paste required,
 the inconsistencies in serialization, the prospect of future bugs and feature
 requests for it, and its current bug track record make it undesirable to

@@ -10,7 +10,7 @@
 
 ## Legal / Policy documents
 
-* CA/B Forum Baseline Requirements: https://cabforum.org/wp-content/uploads/CA-Browser-Forum-BR-1.3.3.pdf
+* CA/B Forum Baseline Requirements: https://cabforum.org/baseline-requirements-documents/
 * Let's Encrypt Policy and Legal Repository (CP, CPS, Subscriber Agreement, Privacy Policy): https://letsencrypt.org/repository/
 * IdenTrust Policy documents (LE's CP/CPS have to be compatible with IdenTrust CP): https://secure.identrust.com/certificates/policy/ts/
 

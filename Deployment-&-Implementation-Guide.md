@@ -1,4 +1,4 @@
-The quick start instructions in the Boulder README, using a docker-compose config, are only suitable for test environments. If you want to run a more production-like Boulder, you'll need to make some changes.
+The quick start instructions in the Boulder README, using a docker-compose config, are only suitable for test environments. If you want to run a more production-like Boulder, you'll need to make some changes. In particular, `docker-compose up` run a number of mock backends, like `ct-test-srv`, that are not needed in production. Also, if one component in the docker config dies, the whole thing dies. You'll want separate systemd units for each component, and ensure that failed units get restarted appropriately.
 
 ### Security Contexts
 The only components that need inbound access from the Internet are `ocsp-responder`, `boulder-wfe`, and `boulder-wfe2`. Additionally, `boulder-publisher` and `boulder-va` need outbound access to the Internet, to send certificates to CT logs and to perform validation requests, respectively.

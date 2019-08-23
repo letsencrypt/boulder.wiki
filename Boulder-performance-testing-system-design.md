@@ -67,6 +67,6 @@ github<---------+report generation+------->storage
 1. Create a set of docker images (likely using docker-compose) that hold a boulder instance, prometheus instance, and load-generator instance that take commit, run time, metrics queries, etc and run a load-generator against a boulder at the specified commit and output the results of the metrics queries
 2. Create a storage system that can store these query results linked to the commit (+ some unique run identifier probably)
 3. Create a method for comparing two sets of query results
-4. Create a can run the docker blob when requested and store the query results in the storage system
+4. Create a system that can run the docker blob when requested and store the query results in the storage system
 5. Tie all of the input/outputs into the docker job manager
 6. (optionally) Create a frontend that allows for arbitrary viewing of query results + comparison of result sets

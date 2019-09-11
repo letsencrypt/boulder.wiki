@@ -6,13 +6,14 @@
 * CAA RFC: https://tools.ietf.org/html/rfc6844
 * CT RFC: https://tools.ietf.org/html/rfc6962
 * JWS RFC: https://tools.ietf.org/html/rfc7515
-* ACME specification draft: https://datatracker.ietf.org/doc/draft-ietf-acme-acme/
+* ACME RFC: https://tools.ietf.org/html/rfc8555
 
 ## Legal / Policy documents
 
 * CA/B Forum Baseline Requirements: https://cabforum.org/baseline-requirements-documents/
 * Let's Encrypt Policy and Legal Repository (CP, CPS, Subscriber Agreement, Privacy Policy): https://letsencrypt.org/repository/
 * IdenTrust Policy documents (LE's CP/CPS have to be compatible with IdenTrust CP): https://secure.identrust.com/certificates/policy/ts/
+* WebTrust for CAs: https://www.cpacanada.ca/en/business-and-accounting-resources/audit-and-assurance/overview-of-webtrust-services/principles-and-criteria
 
 ## Root programs
 * Chrome (not a root program, but has a policy): https://www.chromium.org/Home/chromium-security/root-ca-policy
@@ -24,7 +25,6 @@
 ## Mailing lists
 * IETF ACME: https://www.ietf.org/mail-archive/web/acme/current/maillist.html
 * cabfpub: https://cabforum.org/pipermail/public/
-* mozilla.dev.security: https://groups.google.com/forum/#!forum/mozilla.dev.security
 * mozilla.dev.security.policy: https://groups.google.com/forum/#!forum/mozilla.dev.security.policy
 * ct-policy: https://groups.google.com/a/chromium.org/forum/#!forum/ct-policy
 * IETF TRANS: https://www.ietf.org/mail-archive/web/trans/current/maillist.html

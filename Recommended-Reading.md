@@ -7,6 +7,8 @@
 * CT RFC: https://tools.ietf.org/html/rfc6962
 * JWS RFC: https://tools.ietf.org/html/rfc7515
 * ACME RFC: https://tools.ietf.org/html/rfc8555
+* ACME TLS ALPN challenge ID: https://tools.ietf.org/html/draft-ietf-acme-tls-alpn
+* ACME IP validation ID: https://tools.ietf.org/html/draft-ietf-acme-ip
 
 ## Legal / Policy documents
 

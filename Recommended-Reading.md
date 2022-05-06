@@ -76,6 +76,7 @@ A collection of articles that provide greater depth and nuance on a variety of t
   * Adam Langley's [three](https://www.imperialviolet.org/2012/02/05/crlsets.html) [posts](https://www.imperialviolet.org/2014/04/19/revchecking.html) on the [topic](https://www.imperialviolet.org/2014/04/29/revocationagain.html)
   * Mozilla's [plans for Firefox](https://wiki.mozilla.org/CA/Revocation_Checking_in_Firefox)
   * [Cloudflare's](https://blog.cloudflare.com/high-reliability-ocsp-stapling/) and [Ryan Sleevi's](https://gist.github.com/sleevi/5efe9ef98961ecfb4da8) posts about OCSP Stapling 
+* How TLS clients [build certification paths](https://medium.com/@sleevi_/path-building-vs-path-verifying-the-chain-of-pain-9fbab861d7d6), and what mistakes have been made
 
 ## Past Incidents
 

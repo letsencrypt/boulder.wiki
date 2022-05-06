@@ -12,10 +12,12 @@
   * ACME TLS ALPN Challenge: [RFC 8737](https://datatracker.ietf.org/doc/html/rfc8737)
   * ACME IP Validation: [RFC 8738](https://datatracker.ietf.org/doc/html/rfc8738)
   * ACME Renewal Information (ARI): [working group proposal](https://mailarchive.ietf.org/arch/msg/acme/b-RddSX8TdGYvO3f9c7Lzg6I2I4/)
+* How to structure a CP and/or CPS: [RFC 3647](https://datatracker.ietf.org/doc/html/rfc3647)
 
 ## Legal / Policy documents
 
-* CA/B Forum Baseline Requirements: https://cabforum.org/baseline-requirements-documents/
+* CA/Browser Forum Baseline Requirements: https://cabforum.org/baseline-requirements-documents/
+* CA/Browser Forum Network Security Requirements: https://cabforum.org/network-security-requirements/
 * Let's Encrypt Policy and Legal Repository (CP, CPS, Subscriber Agreement, Privacy Policy): https://letsencrypt.org/repository/
 * IdenTrust Policy documents (LE's CP/CPS have to be compatible with IdenTrust CP): https://secure.identrust.com/certificates/policy/ts/
 * WebTrust for CAs: https://www.cpacanada.ca/en/business-and-accounting-resources/audit-and-assurance/overview-of-webtrust-services/principles-and-criteria

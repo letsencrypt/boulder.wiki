@@ -86,7 +86,7 @@ A collection of past CA Compliance incidents that are valuable learning material
 * [Issues leading to Symantec distrust](https://wiki.mozilla.org/CA:Symantec_Issues)
 * [Issues leading to WoSign distrust](https://wiki.mozilla.org/CA:WoSign_Issues)
 * [Issues leading to PROCERT distrust](https://wiki.mozilla.org/CA:PROCERT_Issues)
-* [Issued leading to Certinomis distrust](https://wiki.mozilla.org/CA/Certinomis_Issues)
+* [Issues leading to Certinomis distrust](https://wiki.mozilla.org/CA/Certinomis_Issues)
 * [Bug 1640805](https://bugzilla.mozilla.org/show_bug.cgi?id=1640805): Delayed publication of revocation information
   * Clarifies that a certificate is not considered revoked until updated OCSP responses are globally visible
 * [Bug 1598390](https://bugzilla.mozilla.org/show_bug.cgi?id=1598390): Null character in root CA URLs

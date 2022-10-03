@@ -65,6 +65,8 @@ A collection of articles that provide greater depth and nuance on a variety of t
   * Especially [the Glossary](https://letsencrypt.org/docs/glossary/)
 * [A Warm Welcome to ASN.1 and DER](https://letsencrypt.org/docs/a-warm-welcome-to-asn1-and-der/)
 * [A Warm Welcome to DNS](https://powerdns.org/hello-dns/)
+* [Let's Encrypt: An Automated Certificate Authority to Encrypt the Entire Web](https://dl.acm.org/doi/10.1145/3319535.3363192), academic paper, 2019
+* [Experiences Deploying Multi-Vantage-Point Domain Validation at Let’s Encrypt](https://www.usenix.org/system/files/sec21fall-birge-lee.pdf), academic paper 2021
 * Why and how to develop [Blameless Postmortems Culture](https://sre.google/sre-book/postmortem-culture/)
 * Fixing the [AddTrust Root Expiration](https://www.agwa.name/blog/post/fixing_the_addtrust_root_expiration)
 * MD5 hash collision to [create a rogue CA](http://www.phreedom.org/research/rogue-ca/)

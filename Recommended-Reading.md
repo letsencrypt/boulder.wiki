@@ -42,8 +42,9 @@ Critical lists for keeping up with the Web PKI and ACME:
 
 * CA/Browser Forum Public: https://lists.cabforum.org/mailman/listinfo/public
 * CA/B Forum Server Certificate Working Group: https://lists.cabforum.org/mailman/listinfo/servercert-wg
-* Mozilla Dev Security Policy: https://groups.google.com/a/mozilla.org/g/dev-security-policy
+* Mozilla Dev Security Policy (MDSP): https://groups.google.com/a/mozilla.org/g/dev-security-policy
   * Previous archive: https://groups.google.com/g/mozilla.dev.security.policy
+* Public list for CCADB (Common CA DataBase): https://groups.google.com/a/ccadb.org/g/public
 * IETF ACME Working Group: https://mailarchive.ietf.org/arch/browse/acme/
 * IETF CT Working Group: https://www.ietf.org/mail-archive/web/trans/current/maillist.html
 * Certificate Transparency Policy: https://groups.google.com/a/chromium.org/g/ct-policy

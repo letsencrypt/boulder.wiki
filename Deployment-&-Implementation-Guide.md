@@ -23,15 +23,19 @@ Boulder components that offer gRPC servers have a `clientNames` section in their
 
 Boulder components that act as gRPC clients are configured with a single `serverAddress` per service. That address should be a hostname, which can resolve to multiple IP addresses, in which case requests will round-robin across those addresses. Note that the gRPC server must offer a TLS certificate that contains the hostname in the `serverAddress` config.
 
-## Database Permissions
+### Issuers
+
+The Boulder CA must be configured with at least one RSA issuing intermediate and one ECDSA issuing intermediate.
+
+### Database Permissions
 
 A list of components needing database access, and example permission grants, is in test/sa_db_users.sql. You'll need to customize this a bit; for instance, unless you are running all your components on `localhost`, you'll want to change the hostname for the grants.
 
-## Audit Logging
+### Audit Logging
 
 All log messages defined by the Baseline Requirements as auditable events, as well as others defined by the Boulder team, are marked with the string `[AUDIT]` at the beginning of their message payload. These messages should be specially filtered and retained per your audit requirements.
 
-## Ports and DNS
+### Ports and DNS
 
 The test environment uses alternate, test-only ports for validating the HTTP and ALPN challenges. You'll want to change these in boulder-va's config to 80 and 443, respectively.
 
